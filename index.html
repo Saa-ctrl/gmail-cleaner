@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gmail Cleaner</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>✉ Gmail Cleaner</h1>
+        <p>Seu Gmail mais leve, organizado e inteligente.</p>
+    </header>
+
+    <main>
+
+        <section class="container">
+
+            <h2>Organize sua caixa de entrada</h2>
+
+            <p>
+                Encontre mensagens antigas e organize
+                seus e-mails de maneira simples.
+            </p>
+
+            <button id="conectar">
+                Conectar minha conta Google
+            </button>
+
+            <div class="opcoes">
+
+                <h3>Deseja excluir mensagens?</h3>
+
+                <button id="sim">SIM</button>
+                <button id="nao">NÃO</button>
+
+            </div>
+
+            <div id="selecaoAno" style="display: none;">
+
+                <h3>Quais anos deseja consultar?</h3>
+
+                <p>Você pode selecionar mais de um ano.</p>
+
+                <div class="anos">
+
+                    <label><input type="checkbox" value="2020"> 2020</label>
+                    <label><input type="checkbox" value="2021"> 2021</label>
+                    <label><input type="checkbox" value="2022"> 2022</label>
+                    <label><input type="checkbox" value="2023"> 2023</label>
+                    <label><input type="checkbox" value="2024"> 2024</label>
+                    <label><input type="checkbox" value="2025"> 2025</label>
+                    <label><input type="checkbox" value="2026"> 2026</label>
+
+                </div>
+
+                <h3>Quais pastas deseja incluir?</h3>
+
+                <div class="pastas">
+
+                    <label><input type="checkbox" id="entrada" checked> Caixa de entrada</label>
+
+                    <label><input type="checkbox" id="enviados"> Enviados</label>
+
+                    <label><input type="checkbox" id="arquivados"> Arquivados</label>
+
+                    <label><input type="checkbox" id="spam"> Spam</label>
+
+                    <label><input type="checkbox" id="lixeira"> Lixeira</label>
+
+                </div>
+
+                <button id="consultar">
+                    CONSULTAR MENSAGENS
+                </button>
+
+            </div>
+
+            <div id="resultado"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p class="assinatura">
+            Desenvolvido por Sabrina da Silva Souza © 2026
+        </p>
+    </footer>
+
+    <!-- POP-UP DE EXCLUSÃO -->
+    <div id="popupExclusao" class="popup-exclusao">
+
+        <h3>✅ EXCLUSÃO CONCLUÍDA!</h3>
+
+        <p id="mensagemExcluidos"></p>
+
+        <p id="totalRestante"></p>
+
+        <button onclick="fecharPopup()">FECHAR</button>
+
+    </div>
+
+    <!-- CONEXÃO COM O JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
